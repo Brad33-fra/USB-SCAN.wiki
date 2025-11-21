@@ -22,3 +22,9 @@ Son succès vient de sa lisibilité et de la richesse de ses bibliothèques.
 3. Ouvre VS Code → `Ctrl+Shift+P` → tape **Git: Clone**.  
 4. Colle l’URL du dépôt GitHub (ex. `https://github.com/ton-compte/ton-depot.git`).  
 5. Choisis un dossier local : le dépôt sera cloné et accessible dans VS Code.
+
+---
+
+# Mémento Pyhton 3
+
+Voici le lien : https://fr.scribd.com/document/440971210/Memento-Python-3
