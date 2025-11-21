@@ -27,4 +27,4 @@ Son succès vient de sa lisibilité et de la richesse de ses bibliothèques.
 
 # Mémento Pyhton 3
 
-Voici le lien : https://fr.scribd.com/document/440971210/Memento-Python-3
+[Mémento Pyhton 3](https://fr.scribd.com/document/440971210/Memento-Python-3)
