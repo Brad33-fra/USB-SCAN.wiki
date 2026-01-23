@@ -1,7 +1,3 @@
-Voici la version modifiée de la présentation avec la différence entre **SQL** et **SQLite**, ainsi que le lien vers le site officiel de **SQLite** :
-
----
-
 # Présentation de SQL
 
 Créé dans les années 1970 chez IBM, **SQL (Structured Query Language)** est un langage standard utilisé pour **interroger et manipuler des bases de données relationnelles**.
