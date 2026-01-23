@@ -6,4 +6,4 @@ SQLite est un système de gestion de base de données relationnelle léger, qui 
 
 Memento SQL : [Site Officiel](https://fr.scribd.com/document/7385934/Memento-SQL)
 
-Memento Python : [Site Officiel] (https://antoinepernot.fr/articles/memento-python)
+Memento Python : [Site Officiel](https://antoinepernot.fr/articles/memento-python)
